@@ -27,18 +27,6 @@ const WelcomePage = () => {
             <span>Iniciar sesión</span>
           </button>
         </Link>
-        <Link to="/dashboard_general" className='welcome-page__button-link'>
-          <button type='submit' className='welcome-page__button welcome-page__button--login'>
-            <FaSignInAlt className='welcome-page__icon' />
-            <span>Dashboard 1 General</span>
-          </button>
-        </Link>
-        <Link to="/dashboard_admin" className='welcome-page__button-link'>
-          <button type='submit' className='welcome-page__button welcome-page__button--login'>
-            <FaSignInAlt className='welcome-page__icon' />
-            <span>Dashboard 2 General</span>
-          </button>
-        </Link>
       </div>
       <div className='welcome-page__feature'>
         <h2 className='welcome-page__feature-title'>Descubre nuestras ventajas</h2>
